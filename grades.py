@@ -1,3 +1,13 @@
+def letter_grade(avg):
+    if avg >= 85:
+        return "A"
+    if avg >= 70:
+        return "B"
+    if avg >= 40:
+        return "C"
+    return "F"
+
+
 def summarize_scores(scores):
     if not scores:
         return None
@@ -20,6 +30,7 @@ def summarize_scores(scores):
     return {
         "count": len(scores),
         "average": round(average, 2),
+        "grade": letter_grade(average),
         "highest": highest,
         "lowest": lowest,
         "passed": passed,
